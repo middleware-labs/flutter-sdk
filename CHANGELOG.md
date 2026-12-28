@@ -16,6 +16,12 @@ Maintaining this file:
 
 ## [Unreleased]
 
+### Changed
+
+- iOS now requires `MiddlewareRum` 2.3.3 or a newer 2.x version, which no
+  longer pulls in the unused `Reachability` pod. Run
+  `pod update MiddlewareRum` in `ios/`.
+
 ## [2.2.3] - 2026-11-03
 
 - iOS now requires `MiddlewareRum` 2.3.1 or a newer 2.x version. Add the Middleware
