@@ -22,6 +22,14 @@ Maintaining this file:
   longer pulls in the unused `Reachability` pod. Run
   `pod update MiddlewareRum` in `ios/`.
 
+### Fixed
+
+- Bumped Android `io.github.middleware-labs:android-sdk` 3.2.2 → 3.2.3.
+  Android crashes now report the thrown exception's class in `exception.type`
+  and `error.type` (before, every crash reported the SDK's internal wrapper
+  class), and a crash whose exception has no message is reported and reaches
+  the app's previous crash handler.
+
 ## [2.2.3] - 2026-11-03
 
 - iOS now requires `MiddlewareRum` 2.3.1 or a newer 2.x version. Add the Middleware
